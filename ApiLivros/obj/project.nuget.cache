@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "nHescvZKmqI=",
+  "success": true,
+  "projectFilePath": "C:\\Chapter.WebApi\\ApiLivros\\ApiLivros.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tamir\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\tamir\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512",
+    "C:\\Users\\tamir\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\11.0.1\\swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
